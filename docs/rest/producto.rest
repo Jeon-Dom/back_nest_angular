@@ -1,0 +1,20 @@
+###Listar productos
+
+GET http://localhost:3000/producto
+
+
+###Crear Producto
+
+POST http://localhost:3000/producto
+Content-Type: application/json
+
+{ 
+
+ "nombre": "teclado 22",
+ "precio": "400.21",
+ "stock":123,
+ "categoriaId":2
+
+} 
+###busqueda 
+GET http://localhost:3000/producto/back?page=3

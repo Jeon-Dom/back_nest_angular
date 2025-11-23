@@ -1,0 +1,22 @@
+POST http://127.0.0.1:3000/auth/register
+Content-Type: application/json
+
+{
+    "name": "Francisco",
+    "email": "fran@gmail.com",
+    "password": "123456"
+}
+
+### Login sin conexion a BDD
+POST http://127.0.0.1:3000/auth/login
+Content-Type: application/json
+
+{
+    "name": "Francisco",
+    "email": "fran@gmail.com",
+    "password": "123456"
+}   
+
+### Usuario
+GET http://127.0.0.1:3000/users
+Authorization: Bearer  eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6InJwMkBobS5jb20iLCJpZCI6MTc2MzkyMTI1NjE0MSwibmFtZSI6InBydWViYTIiLCJpYXQiOjE3NjM5MjEyNTYsImV4cCI6MTc2MzkyNDg1Nn0.g0FPQQuAup3SFpQxjTSBX0AyyepZFbbVOblTUF2sZB8
